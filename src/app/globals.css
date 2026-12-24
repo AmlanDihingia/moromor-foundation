@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+:root {
+  --surface: #ffffff;
+  --surface-raised: #f7f5f2;
+  --ink: #2a1a17;
+  --ink-muted: #6b5650;
+  --line: #e6e1da;
+  --moromor-red: #b3262f;
+  --moromor-red-hover: #8e1c24;
+  --on-red: #ffffff;
+  --marigold: #f2a81d;
+  --on-marigold: #3a2208;
+  --river: #1d6b66;
+  --river-soft: #d5ebe7;
+  --blush: #f7dad3;
+  --focus-ring: #1d6b66;
+  --input-border: #c9bfb3;
+}
+
+@theme inline {
+  --font-display: var(--font-baloo-da-2), "Baloo 2", ui-rounded, system-ui, sans-serif;
+  --font-body: var(--font-hind-siliguri), "Noto Sans Bengali", system-ui, sans-serif;
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-line: var(--line);
+  --color-moromor-red: var(--moromor-red);
+  --color-moromor-red-hover: var(--moromor-red-hover);
+  --color-marigold: var(--marigold);
+  --color-on-marigold: var(--on-marigold);
+  --color-river: var(--river);
+  --color-river-soft: var(--river-soft);
+  --color-blush: var(--blush);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-hind-siliguri), "Noto Sans Bengali", system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.font-display {
+  font-family: var(--font-baloo-da-2), "Baloo 2", ui-rounded, system-ui, sans-serif;
+}
+
+.btn-red {
+  background: var(--moromor-red);
+  color: var(--on-red);
+  transition: background-color 150ms ease, transform 120ms ease;
+}
+
+.btn-red:hover {
+  background: var(--moromor-red-hover);
+}
+
+.btn-red-outline {
+  border: 2px solid var(--moromor-red);
+  color: var(--moromor-red);
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.btn-red-outline:hover {
+  background: var(--blush);
+}
+
+.btn-ink-outline {
+  border: 2px solid var(--ink);
+  color: var(--ink);
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.btn-ink-outline:hover {
+  background: var(--ink);
+  color: var(--surface);
+}
